@@ -1,0 +1,58 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["18", "20", "22"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Test suite
+        run: npm test
+      - name: CLI JSON agrees with the alias formula
+        run: |
+          node src/cli.js --freq 800 --rate 1000 --count 1000 --json > out.json
+          node -e '
+            const d = require("./out.json");
+            if (d.status !== "ok") { console.error(d); process.exit(1); }
+            if (d.alias !== 200) { console.error("alias", d.alias); process.exit(1); }
+            if (d.aliased !== true) { console.error("aliased flag"); process.exit(1); }
+            if (d.peakBin !== 200) { console.error("peak", d.peakBin); process.exit(1); }
+            console.log("alias case ok");
+          '
+      - name: Unaliased tone lands on its own bin
+        run: |
+          node src/cli.js --freq 50 --rate 1000 --count 1000 --json > clean.json
+          node -e '
+            const d = require("./clean.json");
+            if (d.peakBin !== 50) { console.error("peak", d.peakBin); process.exit(1); }
+            if (Math.abs(d.rms - Math.SQRT1_2) > 1e-3) { console.error("rms", d.rms); process.exit(1); }
+            console.log("clean case ok");
+          '
+      - name: Bad input is rejected
+        run: |
+          if node src/cli.js --freq 50 --rate 0; then
+            echo "zero sampling rate was accepted"; exit 1
+          fi
+          echo "rejection ok"
+      - name: Demo data comes from the analysis
+        run: |
+          npm run demo
+          node -e '
+            const d = require("./demo_data.json");
+            if (d.cases.length !== 4) { console.error("cases", d.cases.length); process.exit(1); }
+            for (const c of d.cases) {
+              if (!(c.spectrum.length > 100)) { console.error(c.name); process.exit(1); }
+            }
+            console.log("demo ok");
+          '
