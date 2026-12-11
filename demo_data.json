@@ -1,0 +1,2088 @@
+{
+  "project": "Amer Karim Signal Sampling",
+  "generated_by": "tools/gen-demo.js",
+  "generated_at": "2026-12-11T11:09:26.010Z",
+  "source": "src/sampling.js (JavaScript)",
+  "cases": [
+    {
+      "name": "Well sampled",
+      "arabic": "تردد أقل من نايكويست",
+      "note": "A 50 Hz tone sampled at 1000 Hz. The peak sits exactly on bin 50 and the RMS matches A/root two.",
+      "frequency": 50,
+      "rate": 1000,
+      "count": 1000,
+      "nyquist": 500,
+      "aliased": false,
+      "alias": 50,
+      "peakBin": 50,
+      "peakFrequency": 50,
+      "rms": 0.7071,
+      "spectrum": [
+        {
+          "f": 0,
+          "magnitude": 0
+        },
+        {
+          "f": 4,
+          "magnitude": 0
+        },
+        {
+          "f": 8,
+          "magnitude": 0
+        },
+        {
+          "f": 12,
+          "magnitude": 0
+        },
+        {
+          "f": 16,
+          "magnitude": 0
+        },
+        {
+          "f": 20,
+          "magnitude": 0
+        },
+        {
+          "f": 24,
+          "magnitude": 0
+        },
+        {
+          "f": 28,
+          "magnitude": 0
+        },
+        {
+          "f": 32,
+          "magnitude": 0
+        },
+        {
+          "f": 36,
+          "magnitude": 0
+        },
+        {
+          "f": 40,
+          "magnitude": 0
+        },
+        {
+          "f": 44,
+          "magnitude": 0
+        },
+        {
+          "f": 48,
+          "magnitude": 0
+        },
+        {
+          "f": 52,
+          "magnitude": 0
+        },
+        {
+          "f": 56,
+          "magnitude": 0
+        },
+        {
+          "f": 60,
+          "magnitude": 0
+        },
+        {
+          "f": 64,
+          "magnitude": 0
+        },
+        {
+          "f": 68,
+          "magnitude": 0
+        },
+        {
+          "f": 72,
+          "magnitude": 0
+        },
+        {
+          "f": 76,
+          "magnitude": 0
+        },
+        {
+          "f": 80,
+          "magnitude": 0
+        },
+        {
+          "f": 84,
+          "magnitude": 0
+        },
+        {
+          "f": 88,
+          "magnitude": 0
+        },
+        {
+          "f": 92,
+          "magnitude": 0
+        },
+        {
+          "f": 96,
+          "magnitude": 0
+        },
+        {
+          "f": 100,
+          "magnitude": 0
+        },
+        {
+          "f": 104,
+          "magnitude": 0
+        },
+        {
+          "f": 108,
+          "magnitude": 0
+        },
+        {
+          "f": 112,
+          "magnitude": 0
+        },
+        {
+          "f": 116,
+          "magnitude": 0
+        },
+        {
+          "f": 120,
+          "magnitude": 0
+        },
+        {
+          "f": 124,
+          "magnitude": 0
+        },
+        {
+          "f": 128,
+          "magnitude": 0
+        },
+        {
+          "f": 132,
+          "magnitude": 0
+        },
+        {
+          "f": 136,
+          "magnitude": 0
+        },
+        {
+          "f": 140,
+          "magnitude": 0
+        },
+        {
+          "f": 144,
+          "magnitude": 0
+        },
+        {
+          "f": 148,
+          "magnitude": 0
+        },
+        {
+          "f": 152,
+          "magnitude": 0
+        },
+        {
+          "f": 156,
+          "magnitude": 0
+        },
+        {
+          "f": 160,
+          "magnitude": 0
+        },
+        {
+          "f": 164,
+          "magnitude": 0
+        },
+        {
+          "f": 168,
+          "magnitude": 0
+        },
+        {
+          "f": 172,
+          "magnitude": 0
+        },
+        {
+          "f": 176,
+          "magnitude": 0
+        },
+        {
+          "f": 180,
+          "magnitude": 0
+        },
+        {
+          "f": 184,
+          "magnitude": 0
+        },
+        {
+          "f": 188,
+          "magnitude": 0
+        },
+        {
+          "f": 192,
+          "magnitude": 0
+        },
+        {
+          "f": 196,
+          "magnitude": 0
+        },
+        {
+          "f": 200,
+          "magnitude": 0
+        },
+        {
+          "f": 204,
+          "magnitude": 0
+        },
+        {
+          "f": 208,
+          "magnitude": 0
+        },
+        {
+          "f": 212,
+          "magnitude": 0
+        },
+        {
+          "f": 216,
+          "magnitude": 0
+        },
+        {
+          "f": 220,
+          "magnitude": 0
+        },
+        {
+          "f": 224,
+          "magnitude": 0
+        },
+        {
+          "f": 228,
+          "magnitude": 0
+        },
+        {
+          "f": 232,
+          "magnitude": 0
+        },
+        {
+          "f": 236,
+          "magnitude": 0
+        },
+        {
+          "f": 240,
+          "magnitude": 0
+        },
+        {
+          "f": 244,
+          "magnitude": 0
+        },
+        {
+          "f": 248,
+          "magnitude": 0
+        },
+        {
+          "f": 252,
+          "magnitude": 0
+        },
+        {
+          "f": 256,
+          "magnitude": 0
+        },
+        {
+          "f": 260,
+          "magnitude": 0
+        },
+        {
+          "f": 264,
+          "magnitude": 0
+        },
+        {
+          "f": 268,
+          "magnitude": 0
+        },
+        {
+          "f": 272,
+          "magnitude": 0
+        },
+        {
+          "f": 276,
+          "magnitude": 0
+        },
+        {
+          "f": 280,
+          "magnitude": 0
+        },
+        {
+          "f": 284,
+          "magnitude": 0
+        },
+        {
+          "f": 288,
+          "magnitude": 0
+        },
+        {
+          "f": 292,
+          "magnitude": 0
+        },
+        {
+          "f": 296,
+          "magnitude": 0
+        },
+        {
+          "f": 300,
+          "magnitude": 0
+        },
+        {
+          "f": 304,
+          "magnitude": 0
+        },
+        {
+          "f": 308,
+          "magnitude": 0
+        },
+        {
+          "f": 312,
+          "magnitude": 0
+        },
+        {
+          "f": 316,
+          "magnitude": 0
+        },
+        {
+          "f": 320,
+          "magnitude": 0
+        },
+        {
+          "f": 324,
+          "magnitude": 0
+        },
+        {
+          "f": 328,
+          "magnitude": 0
+        },
+        {
+          "f": 332,
+          "magnitude": 0
+        },
+        {
+          "f": 336,
+          "magnitude": 0
+        },
+        {
+          "f": 340,
+          "magnitude": 0
+        },
+        {
+          "f": 344,
+          "magnitude": 0
+        },
+        {
+          "f": 348,
+          "magnitude": 0
+        },
+        {
+          "f": 352,
+          "magnitude": 0
+        },
+        {
+          "f": 356,
+          "magnitude": 0
+        },
+        {
+          "f": 360,
+          "magnitude": 0
+        },
+        {
+          "f": 364,
+          "magnitude": 0
+        },
+        {
+          "f": 368,
+          "magnitude": 0
+        },
+        {
+          "f": 372,
+          "magnitude": 0
+        },
+        {
+          "f": 376,
+          "magnitude": 0
+        },
+        {
+          "f": 380,
+          "magnitude": 0
+        },
+        {
+          "f": 384,
+          "magnitude": 0
+        },
+        {
+          "f": 388,
+          "magnitude": 0
+        },
+        {
+          "f": 392,
+          "magnitude": 0
+        },
+        {
+          "f": 396,
+          "magnitude": 0
+        },
+        {
+          "f": 400,
+          "magnitude": 0
+        },
+        {
+          "f": 404,
+          "magnitude": 0
+        },
+        {
+          "f": 408,
+          "magnitude": 0
+        },
+        {
+          "f": 412,
+          "magnitude": 0
+        },
+        {
+          "f": 416,
+          "magnitude": 0
+        },
+        {
+          "f": 420,
+          "magnitude": 0
+        },
+        {
+          "f": 424,
+          "magnitude": 0
+        },
+        {
+          "f": 428,
+          "magnitude": 0
+        },
+        {
+          "f": 432,
+          "magnitude": 0
+        },
+        {
+          "f": 436,
+          "magnitude": 0
+        },
+        {
+          "f": 440,
+          "magnitude": 0
+        },
+        {
+          "f": 444,
+          "magnitude": 0
+        },
+        {
+          "f": 448,
+          "magnitude": 0
+        },
+        {
+          "f": 452,
+          "magnitude": 0
+        },
+        {
+          "f": 456,
+          "magnitude": 0
+        },
+        {
+          "f": 460,
+          "magnitude": 0
+        },
+        {
+          "f": 464,
+          "magnitude": 0
+        },
+        {
+          "f": 468,
+          "magnitude": 0
+        },
+        {
+          "f": 472,
+          "magnitude": 0
+        },
+        {
+          "f": 476,
+          "magnitude": 0
+        },
+        {
+          "f": 480,
+          "magnitude": 0
+        },
+        {
+          "f": 484,
+          "magnitude": 0
+        },
+        {
+          "f": 488,
+          "magnitude": 0
+        },
+        {
+          "f": 492,
+          "magnitude": 0
+        },
+        {
+          "f": 496,
+          "magnitude": 0
+        },
+        {
+          "f": 500,
+          "magnitude": 0
+        }
+      ]
+    },
+    {
+      "name": "Near Nyquist",
+      "arabic": "قريب من نايكويست",
+      "note": "A 480 Hz tone at 1000 Hz: still under Nyquist, so the peak is still where the tone is.",
+      "frequency": 480,
+      "rate": 1000,
+      "count": 1000,
+      "nyquist": 500,
+      "aliased": false,
+      "alias": 480,
+      "peakBin": 480,
+      "peakFrequency": 480,
+      "rms": 0.7071,
+      "spectrum": [
+        {
+          "f": 0,
+          "magnitude": 0
+        },
+        {
+          "f": 4,
+          "magnitude": 0
+        },
+        {
+          "f": 8,
+          "magnitude": 0
+        },
+        {
+          "f": 12,
+          "magnitude": 0
+        },
+        {
+          "f": 16,
+          "magnitude": 0
+        },
+        {
+          "f": 20,
+          "magnitude": 0
+        },
+        {
+          "f": 24,
+          "magnitude": 0
+        },
+        {
+          "f": 28,
+          "magnitude": 0
+        },
+        {
+          "f": 32,
+          "magnitude": 0
+        },
+        {
+          "f": 36,
+          "magnitude": 0
+        },
+        {
+          "f": 40,
+          "magnitude": 0
+        },
+        {
+          "f": 44,
+          "magnitude": 0
+        },
+        {
+          "f": 48,
+          "magnitude": 0
+        },
+        {
+          "f": 52,
+          "magnitude": 0
+        },
+        {
+          "f": 56,
+          "magnitude": 0
+        },
+        {
+          "f": 60,
+          "magnitude": 0
+        },
+        {
+          "f": 64,
+          "magnitude": 0
+        },
+        {
+          "f": 68,
+          "magnitude": 0
+        },
+        {
+          "f": 72,
+          "magnitude": 0
+        },
+        {
+          "f": 76,
+          "magnitude": 0
+        },
+        {
+          "f": 80,
+          "magnitude": 0
+        },
+        {
+          "f": 84,
+          "magnitude": 0
+        },
+        {
+          "f": 88,
+          "magnitude": 0
+        },
+        {
+          "f": 92,
+          "magnitude": 0
+        },
+        {
+          "f": 96,
+          "magnitude": 0
+        },
+        {
+          "f": 100,
+          "magnitude": 0
+        },
+        {
+          "f": 104,
+          "magnitude": 0
+        },
+        {
+          "f": 108,
+          "magnitude": 0
+        },
+        {
+          "f": 112,
+          "magnitude": 0
+        },
+        {
+          "f": 116,
+          "magnitude": 0
+        },
+        {
+          "f": 120,
+          "magnitude": 0
+        },
+        {
+          "f": 124,
+          "magnitude": 0
+        },
+        {
+          "f": 128,
+          "magnitude": 0
+        },
+        {
+          "f": 132,
+          "magnitude": 0
+        },
+        {
+          "f": 136,
+          "magnitude": 0
+        },
+        {
+          "f": 140,
+          "magnitude": 0
+        },
+        {
+          "f": 144,
+          "magnitude": 0
+        },
+        {
+          "f": 148,
+          "magnitude": 0
+        },
+        {
+          "f": 152,
+          "magnitude": 0
+        },
+        {
+          "f": 156,
+          "magnitude": 0
+        },
+        {
+          "f": 160,
+          "magnitude": 0
+        },
+        {
+          "f": 164,
+          "magnitude": 0
+        },
+        {
+          "f": 168,
+          "magnitude": 0
+        },
+        {
+          "f": 172,
+          "magnitude": 0
+        },
+        {
+          "f": 176,
+          "magnitude": 0
+        },
+        {
+          "f": 180,
+          "magnitude": 0
+        },
+        {
+          "f": 184,
+          "magnitude": 0
+        },
+        {
+          "f": 188,
+          "magnitude": 0
+        },
+        {
+          "f": 192,
+          "magnitude": 0
+        },
+        {
+          "f": 196,
+          "magnitude": 0
+        },
+        {
+          "f": 200,
+          "magnitude": 0
+        },
+        {
+          "f": 204,
+          "magnitude": 0
+        },
+        {
+          "f": 208,
+          "magnitude": 0
+        },
+        {
+          "f": 212,
+          "magnitude": 0
+        },
+        {
+          "f": 216,
+          "magnitude": 0
+        },
+        {
+          "f": 220,
+          "magnitude": 0
+        },
+        {
+          "f": 224,
+          "magnitude": 0
+        },
+        {
+          "f": 228,
+          "magnitude": 0
+        },
+        {
+          "f": 232,
+          "magnitude": 0
+        },
+        {
+          "f": 236,
+          "magnitude": 0
+        },
+        {
+          "f": 240,
+          "magnitude": 0
+        },
+        {
+          "f": 244,
+          "magnitude": 0
+        },
+        {
+          "f": 248,
+          "magnitude": 0
+        },
+        {
+          "f": 252,
+          "magnitude": 0
+        },
+        {
+          "f": 256,
+          "magnitude": 0
+        },
+        {
+          "f": 260,
+          "magnitude": 0
+        },
+        {
+          "f": 264,
+          "magnitude": 0
+        },
+        {
+          "f": 268,
+          "magnitude": 0
+        },
+        {
+          "f": 272,
+          "magnitude": 0
+        },
+        {
+          "f": 276,
+          "magnitude": 0
+        },
+        {
+          "f": 280,
+          "magnitude": 0
+        },
+        {
+          "f": 284,
+          "magnitude": 0
+        },
+        {
+          "f": 288,
+          "magnitude": 0
+        },
+        {
+          "f": 292,
+          "magnitude": 0
+        },
+        {
+          "f": 296,
+          "magnitude": 0
+        },
+        {
+          "f": 300,
+          "magnitude": 0
+        },
+        {
+          "f": 304,
+          "magnitude": 0
+        },
+        {
+          "f": 308,
+          "magnitude": 0
+        },
+        {
+          "f": 312,
+          "magnitude": 0
+        },
+        {
+          "f": 316,
+          "magnitude": 0
+        },
+        {
+          "f": 320,
+          "magnitude": 0
+        },
+        {
+          "f": 324,
+          "magnitude": 0
+        },
+        {
+          "f": 328,
+          "magnitude": 0
+        },
+        {
+          "f": 332,
+          "magnitude": 0
+        },
+        {
+          "f": 336,
+          "magnitude": 0
+        },
+        {
+          "f": 340,
+          "magnitude": 0
+        },
+        {
+          "f": 344,
+          "magnitude": 0
+        },
+        {
+          "f": 348,
+          "magnitude": 0
+        },
+        {
+          "f": 352,
+          "magnitude": 0
+        },
+        {
+          "f": 356,
+          "magnitude": 0
+        },
+        {
+          "f": 360,
+          "magnitude": 0
+        },
+        {
+          "f": 364,
+          "magnitude": 0
+        },
+        {
+          "f": 368,
+          "magnitude": 0
+        },
+        {
+          "f": 372,
+          "magnitude": 0
+        },
+        {
+          "f": 376,
+          "magnitude": 0
+        },
+        {
+          "f": 380,
+          "magnitude": 0
+        },
+        {
+          "f": 384,
+          "magnitude": 0
+        },
+        {
+          "f": 388,
+          "magnitude": 0
+        },
+        {
+          "f": 392,
+          "magnitude": 0
+        },
+        {
+          "f": 396,
+          "magnitude": 0
+        },
+        {
+          "f": 400,
+          "magnitude": 0
+        },
+        {
+          "f": 404,
+          "magnitude": 0
+        },
+        {
+          "f": 408,
+          "magnitude": 0
+        },
+        {
+          "f": 412,
+          "magnitude": 0
+        },
+        {
+          "f": 416,
+          "magnitude": 0
+        },
+        {
+          "f": 420,
+          "magnitude": 0
+        },
+        {
+          "f": 424,
+          "magnitude": 0
+        },
+        {
+          "f": 428,
+          "magnitude": 0
+        },
+        {
+          "f": 432,
+          "magnitude": 0
+        },
+        {
+          "f": 436,
+          "magnitude": 0
+        },
+        {
+          "f": 440,
+          "magnitude": 0
+        },
+        {
+          "f": 444,
+          "magnitude": 0
+        },
+        {
+          "f": 448,
+          "magnitude": 0
+        },
+        {
+          "f": 452,
+          "magnitude": 0
+        },
+        {
+          "f": 456,
+          "magnitude": 0
+        },
+        {
+          "f": 460,
+          "magnitude": 0
+        },
+        {
+          "f": 464,
+          "magnitude": 0
+        },
+        {
+          "f": 468,
+          "magnitude": 0
+        },
+        {
+          "f": 472,
+          "magnitude": 0
+        },
+        {
+          "f": 476,
+          "magnitude": 0
+        },
+        {
+          "f": 480,
+          "magnitude": 500
+        },
+        {
+          "f": 484,
+          "magnitude": 0
+        },
+        {
+          "f": 488,
+          "magnitude": 0
+        },
+        {
+          "f": 492,
+          "magnitude": 0
+        },
+        {
+          "f": 496,
+          "magnitude": 0
+        },
+        {
+          "f": 500,
+          "magnitude": 0
+        }
+      ]
+    },
+    {
+      "name": "Aliased",
+      "arabic": "تردد مستعار",
+      "note": "An 800 Hz tone at 1000 Hz. The samples cannot tell it apart from 200 Hz, and the spectrum shows the 200 Hz alias.",
+      "frequency": 800,
+      "rate": 1000,
+      "count": 1000,
+      "nyquist": 500,
+      "aliased": true,
+      "alias": 200,
+      "peakBin": 200,
+      "peakFrequency": 200,
+      "rms": 0.7071,
+      "spectrum": [
+        {
+          "f": 0,
+          "magnitude": 0
+        },
+        {
+          "f": 4,
+          "magnitude": 0
+        },
+        {
+          "f": 8,
+          "magnitude": 0
+        },
+        {
+          "f": 12,
+          "magnitude": 0
+        },
+        {
+          "f": 16,
+          "magnitude": 0
+        },
+        {
+          "f": 20,
+          "magnitude": 0
+        },
+        {
+          "f": 24,
+          "magnitude": 0
+        },
+        {
+          "f": 28,
+          "magnitude": 0
+        },
+        {
+          "f": 32,
+          "magnitude": 0
+        },
+        {
+          "f": 36,
+          "magnitude": 0
+        },
+        {
+          "f": 40,
+          "magnitude": 0
+        },
+        {
+          "f": 44,
+          "magnitude": 0
+        },
+        {
+          "f": 48,
+          "magnitude": 0
+        },
+        {
+          "f": 52,
+          "magnitude": 0
+        },
+        {
+          "f": 56,
+          "magnitude": 0
+        },
+        {
+          "f": 60,
+          "magnitude": 0
+        },
+        {
+          "f": 64,
+          "magnitude": 0
+        },
+        {
+          "f": 68,
+          "magnitude": 0
+        },
+        {
+          "f": 72,
+          "magnitude": 0
+        },
+        {
+          "f": 76,
+          "magnitude": 0
+        },
+        {
+          "f": 80,
+          "magnitude": 0
+        },
+        {
+          "f": 84,
+          "magnitude": 0
+        },
+        {
+          "f": 88,
+          "magnitude": 0
+        },
+        {
+          "f": 92,
+          "magnitude": 0
+        },
+        {
+          "f": 96,
+          "magnitude": 0
+        },
+        {
+          "f": 100,
+          "magnitude": 0
+        },
+        {
+          "f": 104,
+          "magnitude": 0
+        },
+        {
+          "f": 108,
+          "magnitude": 0
+        },
+        {
+          "f": 112,
+          "magnitude": 0
+        },
+        {
+          "f": 116,
+          "magnitude": 0
+        },
+        {
+          "f": 120,
+          "magnitude": 0
+        },
+        {
+          "f": 124,
+          "magnitude": 0
+        },
+        {
+          "f": 128,
+          "magnitude": 0
+        },
+        {
+          "f": 132,
+          "magnitude": 0
+        },
+        {
+          "f": 136,
+          "magnitude": 0
+        },
+        {
+          "f": 140,
+          "magnitude": 0
+        },
+        {
+          "f": 144,
+          "magnitude": 0
+        },
+        {
+          "f": 148,
+          "magnitude": 0
+        },
+        {
+          "f": 152,
+          "magnitude": 0
+        },
+        {
+          "f": 156,
+          "magnitude": 0
+        },
+        {
+          "f": 160,
+          "magnitude": 0
+        },
+        {
+          "f": 164,
+          "magnitude": 0
+        },
+        {
+          "f": 168,
+          "magnitude": 0
+        },
+        {
+          "f": 172,
+          "magnitude": 0
+        },
+        {
+          "f": 176,
+          "magnitude": 0
+        },
+        {
+          "f": 180,
+          "magnitude": 0
+        },
+        {
+          "f": 184,
+          "magnitude": 0
+        },
+        {
+          "f": 188,
+          "magnitude": 0
+        },
+        {
+          "f": 192,
+          "magnitude": 0
+        },
+        {
+          "f": 196,
+          "magnitude": 0
+        },
+        {
+          "f": 200,
+          "magnitude": 500
+        },
+        {
+          "f": 204,
+          "magnitude": 0
+        },
+        {
+          "f": 208,
+          "magnitude": 0
+        },
+        {
+          "f": 212,
+          "magnitude": 0
+        },
+        {
+          "f": 216,
+          "magnitude": 0
+        },
+        {
+          "f": 220,
+          "magnitude": 0
+        },
+        {
+          "f": 224,
+          "magnitude": 0
+        },
+        {
+          "f": 228,
+          "magnitude": 0
+        },
+        {
+          "f": 232,
+          "magnitude": 0
+        },
+        {
+          "f": 236,
+          "magnitude": 0
+        },
+        {
+          "f": 240,
+          "magnitude": 0
+        },
+        {
+          "f": 244,
+          "magnitude": 0
+        },
+        {
+          "f": 248,
+          "magnitude": 0
+        },
+        {
+          "f": 252,
+          "magnitude": 0
+        },
+        {
+          "f": 256,
+          "magnitude": 0
+        },
+        {
+          "f": 260,
+          "magnitude": 0
+        },
+        {
+          "f": 264,
+          "magnitude": 0
+        },
+        {
+          "f": 268,
+          "magnitude": 0
+        },
+        {
+          "f": 272,
+          "magnitude": 0
+        },
+        {
+          "f": 276,
+          "magnitude": 0
+        },
+        {
+          "f": 280,
+          "magnitude": 0
+        },
+        {
+          "f": 284,
+          "magnitude": 0
+        },
+        {
+          "f": 288,
+          "magnitude": 0
+        },
+        {
+          "f": 292,
+          "magnitude": 0
+        },
+        {
+          "f": 296,
+          "magnitude": 0
+        },
+        {
+          "f": 300,
+          "magnitude": 0
+        },
+        {
+          "f": 304,
+          "magnitude": 0
+        },
+        {
+          "f": 308,
+          "magnitude": 0
+        },
+        {
+          "f": 312,
+          "magnitude": 0
+        },
+        {
+          "f": 316,
+          "magnitude": 0
+        },
+        {
+          "f": 320,
+          "magnitude": 0
+        },
+        {
+          "f": 324,
+          "magnitude": 0
+        },
+        {
+          "f": 328,
+          "magnitude": 0
+        },
+        {
+          "f": 332,
+          "magnitude": 0
+        },
+        {
+          "f": 336,
+          "magnitude": 0
+        },
+        {
+          "f": 340,
+          "magnitude": 0
+        },
+        {
+          "f": 344,
+          "magnitude": 0
+        },
+        {
+          "f": 348,
+          "magnitude": 0
+        },
+        {
+          "f": 352,
+          "magnitude": 0
+        },
+        {
+          "f": 356,
+          "magnitude": 0
+        },
+        {
+          "f": 360,
+          "magnitude": 0
+        },
+        {
+          "f": 364,
+          "magnitude": 0
+        },
+        {
+          "f": 368,
+          "magnitude": 0
+        },
+        {
+          "f": 372,
+          "magnitude": 0
+        },
+        {
+          "f": 376,
+          "magnitude": 0
+        },
+        {
+          "f": 380,
+          "magnitude": 0
+        },
+        {
+          "f": 384,
+          "magnitude": 0
+        },
+        {
+          "f": 388,
+          "magnitude": 0
+        },
+        {
+          "f": 392,
+          "magnitude": 0
+        },
+        {
+          "f": 396,
+          "magnitude": 0
+        },
+        {
+          "f": 400,
+          "magnitude": 0
+        },
+        {
+          "f": 404,
+          "magnitude": 0
+        },
+        {
+          "f": 408,
+          "magnitude": 0
+        },
+        {
+          "f": 412,
+          "magnitude": 0
+        },
+        {
+          "f": 416,
+          "magnitude": 0
+        },
+        {
+          "f": 420,
+          "magnitude": 0
+        },
+        {
+          "f": 424,
+          "magnitude": 0
+        },
+        {
+          "f": 428,
+          "magnitude": 0
+        },
+        {
+          "f": 432,
+          "magnitude": 0
+        },
+        {
+          "f": 436,
+          "magnitude": 0
+        },
+        {
+          "f": 440,
+          "magnitude": 0
+        },
+        {
+          "f": 444,
+          "magnitude": 0
+        },
+        {
+          "f": 448,
+          "magnitude": 0
+        },
+        {
+          "f": 452,
+          "magnitude": 0
+        },
+        {
+          "f": 456,
+          "magnitude": 0
+        },
+        {
+          "f": 460,
+          "magnitude": 0
+        },
+        {
+          "f": 464,
+          "magnitude": 0
+        },
+        {
+          "f": 468,
+          "magnitude": 0
+        },
+        {
+          "f": 472,
+          "magnitude": 0
+        },
+        {
+          "f": 476,
+          "magnitude": 0
+        },
+        {
+          "f": 480,
+          "magnitude": 0
+        },
+        {
+          "f": 484,
+          "magnitude": 0
+        },
+        {
+          "f": 488,
+          "magnitude": 0
+        },
+        {
+          "f": 492,
+          "magnitude": 0
+        },
+        {
+          "f": 496,
+          "magnitude": 0
+        },
+        {
+          "f": 500,
+          "magnitude": 0
+        }
+      ]
+    },
+    {
+      "name": "Badly undersampled",
+      "arabic": "أخذ عينات غير كافٍ",
+      "note": "A 1200 Hz tone at 1000 Hz folds to 200 Hz. Nothing in the samples reveals the original frequency.",
+      "frequency": 1200,
+      "rate": 1000,
+      "count": 1000,
+      "nyquist": 500,
+      "aliased": true,
+      "alias": 200,
+      "peakBin": 200,
+      "peakFrequency": 200,
+      "rms": 0.7071,
+      "spectrum": [
+        {
+          "f": 0,
+          "magnitude": 0
+        },
+        {
+          "f": 4,
+          "magnitude": 0
+        },
+        {
+          "f": 8,
+          "magnitude": 0
+        },
+        {
+          "f": 12,
+          "magnitude": 0
+        },
+        {
+          "f": 16,
+          "magnitude": 0
+        },
+        {
+          "f": 20,
+          "magnitude": 0
+        },
+        {
+          "f": 24,
+          "magnitude": 0
+        },
+        {
+          "f": 28,
+          "magnitude": 0
+        },
+        {
+          "f": 32,
+          "magnitude": 0
+        },
+        {
+          "f": 36,
+          "magnitude": 0
+        },
+        {
+          "f": 40,
+          "magnitude": 0
+        },
+        {
+          "f": 44,
+          "magnitude": 0
+        },
+        {
+          "f": 48,
+          "magnitude": 0
+        },
+        {
+          "f": 52,
+          "magnitude": 0
+        },
+        {
+          "f": 56,
+          "magnitude": 0
+        },
+        {
+          "f": 60,
+          "magnitude": 0
+        },
+        {
+          "f": 64,
+          "magnitude": 0
+        },
+        {
+          "f": 68,
+          "magnitude": 0
+        },
+        {
+          "f": 72,
+          "magnitude": 0
+        },
+        {
+          "f": 76,
+          "magnitude": 0
+        },
+        {
+          "f": 80,
+          "magnitude": 0
+        },
+        {
+          "f": 84,
+          "magnitude": 0
+        },
+        {
+          "f": 88,
+          "magnitude": 0
+        },
+        {
+          "f": 92,
+          "magnitude": 0
+        },
+        {
+          "f": 96,
+          "magnitude": 0
+        },
+        {
+          "f": 100,
+          "magnitude": 0
+        },
+        {
+          "f": 104,
+          "magnitude": 0
+        },
+        {
+          "f": 108,
+          "magnitude": 0
+        },
+        {
+          "f": 112,
+          "magnitude": 0
+        },
+        {
+          "f": 116,
+          "magnitude": 0
+        },
+        {
+          "f": 120,
+          "magnitude": 0
+        },
+        {
+          "f": 124,
+          "magnitude": 0
+        },
+        {
+          "f": 128,
+          "magnitude": 0
+        },
+        {
+          "f": 132,
+          "magnitude": 0
+        },
+        {
+          "f": 136,
+          "magnitude": 0
+        },
+        {
+          "f": 140,
+          "magnitude": 0
+        },
+        {
+          "f": 144,
+          "magnitude": 0
+        },
+        {
+          "f": 148,
+          "magnitude": 0
+        },
+        {
+          "f": 152,
+          "magnitude": 0
+        },
+        {
+          "f": 156,
+          "magnitude": 0
+        },
+        {
+          "f": 160,
+          "magnitude": 0
+        },
+        {
+          "f": 164,
+          "magnitude": 0
+        },
+        {
+          "f": 168,
+          "magnitude": 0
+        },
+        {
+          "f": 172,
+          "magnitude": 0
+        },
+        {
+          "f": 176,
+          "magnitude": 0
+        },
+        {
+          "f": 180,
+          "magnitude": 0
+        },
+        {
+          "f": 184,
+          "magnitude": 0
+        },
+        {
+          "f": 188,
+          "magnitude": 0
+        },
+        {
+          "f": 192,
+          "magnitude": 0
+        },
+        {
+          "f": 196,
+          "magnitude": 0
+        },
+        {
+          "f": 200,
+          "magnitude": 500
+        },
+        {
+          "f": 204,
+          "magnitude": 0
+        },
+        {
+          "f": 208,
+          "magnitude": 0
+        },
+        {
+          "f": 212,
+          "magnitude": 0
+        },
+        {
+          "f": 216,
+          "magnitude": 0
+        },
+        {
+          "f": 220,
+          "magnitude": 0
+        },
+        {
+          "f": 224,
+          "magnitude": 0
+        },
+        {
+          "f": 228,
+          "magnitude": 0
+        },
+        {
+          "f": 232,
+          "magnitude": 0
+        },
+        {
+          "f": 236,
+          "magnitude": 0
+        },
+        {
+          "f": 240,
+          "magnitude": 0
+        },
+        {
+          "f": 244,
+          "magnitude": 0
+        },
+        {
+          "f": 248,
+          "magnitude": 0
+        },
+        {
+          "f": 252,
+          "magnitude": 0
+        },
+        {
+          "f": 256,
+          "magnitude": 0
+        },
+        {
+          "f": 260,
+          "magnitude": 0
+        },
+        {
+          "f": 264,
+          "magnitude": 0
+        },
+        {
+          "f": 268,
+          "magnitude": 0
+        },
+        {
+          "f": 272,
+          "magnitude": 0
+        },
+        {
+          "f": 276,
+          "magnitude": 0
+        },
+        {
+          "f": 280,
+          "magnitude": 0
+        },
+        {
+          "f": 284,
+          "magnitude": 0
+        },
+        {
+          "f": 288,
+          "magnitude": 0
+        },
+        {
+          "f": 292,
+          "magnitude": 0
+        },
+        {
+          "f": 296,
+          "magnitude": 0
+        },
+        {
+          "f": 300,
+          "magnitude": 0
+        },
+        {
+          "f": 304,
+          "magnitude": 0
+        },
+        {
+          "f": 308,
+          "magnitude": 0
+        },
+        {
+          "f": 312,
+          "magnitude": 0
+        },
+        {
+          "f": 316,
+          "magnitude": 0
+        },
+        {
+          "f": 320,
+          "magnitude": 0
+        },
+        {
+          "f": 324,
+          "magnitude": 0
+        },
+        {
+          "f": 328,
+          "magnitude": 0
+        },
+        {
+          "f": 332,
+          "magnitude": 0
+        },
+        {
+          "f": 336,
+          "magnitude": 0
+        },
+        {
+          "f": 340,
+          "magnitude": 0
+        },
+        {
+          "f": 344,
+          "magnitude": 0
+        },
+        {
+          "f": 348,
+          "magnitude": 0
+        },
+        {
+          "f": 352,
+          "magnitude": 0
+        },
+        {
+          "f": 356,
+          "magnitude": 0
+        },
+        {
+          "f": 360,
+          "magnitude": 0
+        },
+        {
+          "f": 364,
+          "magnitude": 0
+        },
+        {
+          "f": 368,
+          "magnitude": 0
+        },
+        {
+          "f": 372,
+          "magnitude": 0
+        },
+        {
+          "f": 376,
+          "magnitude": 0
+        },
+        {
+          "f": 380,
+          "magnitude": 0
+        },
+        {
+          "f": 384,
+          "magnitude": 0
+        },
+        {
+          "f": 388,
+          "magnitude": 0
+        },
+        {
+          "f": 392,
+          "magnitude": 0
+        },
+        {
+          "f": 396,
+          "magnitude": 0
+        },
+        {
+          "f": 400,
+          "magnitude": 0
+        },
+        {
+          "f": 404,
+          "magnitude": 0
+        },
+        {
+          "f": 408,
+          "magnitude": 0
+        },
+        {
+          "f": 412,
+          "magnitude": 0
+        },
+        {
+          "f": 416,
+          "magnitude": 0
+        },
+        {
+          "f": 420,
+          "magnitude": 0
+        },
+        {
+          "f": 424,
+          "magnitude": 0
+        },
+        {
+          "f": 428,
+          "magnitude": 0
+        },
+        {
+          "f": 432,
+          "magnitude": 0
+        },
+        {
+          "f": 436,
+          "magnitude": 0
+        },
+        {
+          "f": 440,
+          "magnitude": 0
+        },
+        {
+          "f": 444,
+          "magnitude": 0
+        },
+        {
+          "f": 448,
+          "magnitude": 0
+        },
+        {
+          "f": 452,
+          "magnitude": 0
+        },
+        {
+          "f": 456,
+          "magnitude": 0
+        },
+        {
+          "f": 460,
+          "magnitude": 0
+        },
+        {
+          "f": 464,
+          "magnitude": 0
+        },
+        {
+          "f": 468,
+          "magnitude": 0
+        },
+        {
+          "f": 472,
+          "magnitude": 0
+        },
+        {
+          "f": 476,
+          "magnitude": 0
+        },
+        {
+          "f": 480,
+          "magnitude": 0
+        },
+        {
+          "f": 484,
+          "magnitude": 0
+        },
+        {
+          "f": 488,
+          "magnitude": 0
+        },
+        {
+          "f": 492,
+          "magnitude": 0
+        },
+        {
+          "f": 496,
+          "magnitude": 0
+        },
+        {
+          "f": 500,
+          "magnitude": 0
+        }
+      ]
+    }
+  ]
+}
