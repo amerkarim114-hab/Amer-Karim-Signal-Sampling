@@ -1,0 +1,15 @@
+{
+  "name": "amer-karim-signal-sampling",
+  "version": "1.0.0",
+  "description": "Sampling, aliasing, DFT spectra and sinc reconstruction. By Amer Karim",
+  "type": "module",
+  "license": "MIT",
+  "author": "Amer Karim",
+  "main": "src/sampling.js",
+  "scripts": {
+    "test": "node --test tests/sampling.test.js",
+    "demo": "node tools/gen-demo.js",
+    "cli": "node src/cli.js"
+  },
+  "engines": { "node": ">=18" }
+}
